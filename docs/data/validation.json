@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-10-15T15:52:44.659Z",
+  "generated_at": "2026-12-03T14:01:09.356Z",
   "yellow": {
     "flag_level": "YELLOW",
-    "months": 41,
+    "months": 43,
     "span": {
       "first": "2023-06",
-      "last": "2026-10"
+      "last": "2026-12"
     },
     "recession_months": 0,
-    "expansion_months": 41,
+    "expansion_months": 43,
     "hit_rate": null,
     "false_positive_rate": 1,
     "precision": 0,
     "avg_lead_months": null,
-    "brier": 0.2089,
+    "brier": 0.2079,
     "confusion": {
       "tp": 0,
-      "fp": 41,
+      "fp": 43,
       "tn": 0,
       "fn": 0
     },
@@ -24,22 +24,22 @@
   },
   "red": {
     "flag_level": "RED",
-    "months": 41,
+    "months": 43,
     "span": {
       "first": "2023-06",
-      "last": "2026-10"
+      "last": "2026-12"
     },
     "recession_months": 0,
-    "expansion_months": 41,
+    "expansion_months": 43,
     "hit_rate": null,
     "false_positive_rate": 0,
     "precision": null,
     "avg_lead_months": null,
-    "brier": 0.2089,
+    "brier": 0.2079,
     "confusion": {
       "tp": 0,
       "fp": 0,
-      "tn": 41,
+      "tn": 43,
       "fn": 0
     },
     "episodes": []
