@@ -291,7 +291,7 @@
     "alert": "YELLOW",
     "layers": {
       "financial_lead": 41.7,
-      "labor": 37.8,
+      "labor": 37.4,
       "inflation": 71.8,
       "real_economy": 47,
       "micro": 33.2,
@@ -303,8 +303,8 @@
     "composite": 43.7,
     "alert": "YELLOW",
     "layers": {
-      "financial_lead": 40.4,
-      "labor": 37.2,
+      "financial_lead": 40.5,
+      "labor": 36.9,
       "inflation": 71.9,
       "real_economy": 46.9,
       "micro": 33.2,

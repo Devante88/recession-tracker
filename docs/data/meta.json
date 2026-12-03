@@ -60,16 +60,16 @@
     },
     {
       "fred_id": "VIXCLS",
-      "latest_date": "2026-12-01",
-      "days": 2,
+      "latest_date": "2026-12-02",
+      "days": 1,
       "sla": 10,
       "stale": false,
       "missing": false
     },
     {
       "fred_id": "BAMLH0A0HYM2",
-      "latest_date": "2026-12-01",
-      "days": 2,
+      "latest_date": "2026-12-02",
+      "days": 1,
       "sla": 10,
       "stale": false,
       "missing": false
@@ -140,8 +140,8 @@
     },
     {
       "fred_id": "ICSA",
-      "latest_date": "2026-11-21",
-      "days": 12,
+      "latest_date": "2026-11-28",
+      "days": 5,
       "sla": 21,
       "stale": false,
       "missing": false
